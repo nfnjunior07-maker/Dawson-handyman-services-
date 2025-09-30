@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dawson Handyman Service</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <h1 class="logo"><a href="index.html">Dawson Handyman Service</a></h1>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <h2>Quality Work You Can Trust</h2>
+    <p>Blocks, stone, concrete, pavers, landscaping, drywall, tile, backsplash, paint & more.</p>
+    <p><a href="tel:+17025049971" class="btn">Call Now: +1 (702) 504-9971</a></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2025 Dawson Handyman Service |
+       <a href="tel:+17025049971" style="color:#fff;">Call us: +1 (702) 504-9971</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
